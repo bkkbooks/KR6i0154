@@ -1,0 +1,45 @@
+canonical_identifier: bkk:krp/KR6i0154/v1
+canonical_location: https://kanripo.org/bkk/KR6i0154/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛為優填王說王法政論經
+  identifiers:
+    alt_id:
+    - T14n0524
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0524.xml
+    old_id: T14n0524
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0154_000.yaml, hash: 'sha256:ad2c1e9b85c5b7dac3dd94504f8f652d08e14b1760f1525a386671181bbebede'}
+  - {seq: 1, filename: KR6i0154_001.yaml, hash: 'sha256:3e5454ca89284d92fb7938e3425d8d2e599ae78124599acd9c756c6e6b79badb'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0154_001.markers.yaml, hash: 'sha256:9ca0e0019a6c3ef0731f0f2a384fda10526659ec66c009aa8ea67d6f51c5476c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0154_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3568
+  label: 佛為優填王說王法政論經
+  type: juan
+  level: 1
+hash: sha256:08f32263784c802144ca4237b477c8496ca257fe3da30c9cfa1491f6fea985e2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

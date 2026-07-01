@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0154/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0154/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛為優填王說王法政論經
+  identifiers:
+    krp: KR6i0154
+    cbeta: T14n0524
+    cbeta_old_id: T14n0524
+    authorityid: CA0001089
+    json_key: T0524
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0524.xml
+    old_id: T14n0524
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0154_000-T.yaml, hash: 'sha256:ad2c1e9b85c5b7dac3dd94504f8f652d08e14b1760f1525a386671181bbebede'}
+  - {seq: 1, filename: KR6i0154_001-T.yaml, hash: 'sha256:a81c03977b9be2d364d0ca5bc8e9c9790cea52a5b38fb778eb3d170f0a6f1e2c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0154_000-T.markers.yaml, hash: 'sha256:bcd34cde037de023b9eeaabb38136c38f6fb2b594a8a3617f9d4a901515ec699'}
+  - {seq: 1, role: markers, filename: assets/KR6i0154_001-T.markers.yaml, hash: 'sha256:15cbc974c594c65e62fea691b0f3e248c6f1716c523b030fb80b1be714883ec1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0154_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3568
+  label: 佛為優填王說王法政論經
+  type: juan
+  level: 1
+hash: sha256:0a6a944eb1771e4400695f3a9fa0f83c0ec209381b8be82ea2336cf95aca0f5a
