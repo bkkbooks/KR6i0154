@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0154_000.yaml, hash: 'sha256:ad2c1e9b85c5b7dac3dd94504f8f652d08e14b1760f1525a386671181bbebede'}
-  - {seq: 1, filename: KR6i0154_001.yaml, hash: 'sha256:3e5454ca89284d92fb7938e3425d8d2e599ae78124599acd9c756c6e6b79badb'}
+  - {seq: 1, filename: KR6i0154_001.yaml, hash: 'sha256:a81c03977b9be2d364d0ca5bc8e9c9790cea52a5b38fb778eb3d170f0a6f1e2c'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0154_001.markers.yaml, hash: 'sha256:9ca0e0019a6c3ef0731f0f2a384fda10526659ec66c009aa8ea67d6f51c5476c'}
+  - {seq: 0, role: markers, filename: assets/KR6i0154_000.markers.yaml, hash: 'sha256:dbad884b036fc701f8cab0860a887f24140f64602f0072991fd5f7cd165ad6e4'}
+  - {seq: 1, role: markers, filename: assets/KR6i0154_001.markers.yaml, hash: 'sha256:b3b7f62e0cd6f1094e56772d41f442069ceee36833239a040260a2eb9fc5a06b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 佛為優填王說王法政論經
   type: juan
   level: 1
-hash: sha256:08f32263784c802144ca4237b477c8496ca257fe3da30c9cfa1491f6fea985e2
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:64ae7d2afdd38400c18f2f97f93bfc2c99786f42359a1afa764990080682c537
