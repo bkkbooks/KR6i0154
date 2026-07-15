@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0154/v1
 canonical_location: https://kanripo.org/bkk/KR6i0154/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛為優填王說王法政論經
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0154_000.yaml, hash: 'sha256:ad2c1e9b85c5b7dac3dd94504f8f652d08e14b1760f1525a386671181bbebede'}
-  - {seq: 1, filename: KR6i0154_001.yaml, hash: 'sha256:a81c03977b9be2d364d0ca5bc8e9c9790cea52a5b38fb778eb3d170f0a6f1e2c'}
+  - {seq: 1, filename: KR6i0154_001.yaml, hash: 'sha256:82930c15160b423c578e1da6bd30fa9d3fcb21d8581e363b08eae7286c111249'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0154_000.markers.yaml, hash: 'sha256:dbad884b036fc701f8cab0860a887f24140f64602f0072991fd5f7cd165ad6e4'}
-  - {seq: 1, role: markers, filename: assets/KR6i0154_001.markers.yaml, hash: 'sha256:b3b7f62e0cd6f1094e56772d41f442069ceee36833239a040260a2eb9fc5a06b'}
+  - {seq: 1, role: markers, filename: assets/KR6i0154_001.markers.yaml, hash: 'sha256:ac8a9613eee9b5ecf4d3f5158eb0be87d210df33e009dcaa58f61b49b987fa21'}
 table_of_contents:
 - ref:
     seq: 1
@@ -40,4 +40,7 @@ table_of_contents:
   label: 佛為優填王說王法政論經
   type: juan
   level: 1
-hash: sha256:64ae7d2afdd38400c18f2f97f93bfc2c99786f42359a1afa764990080682c537
+hash: sha256:e94aa5e5a5f0bfdb156b217cad66a7556264cab19461393fc8aaf2038cc3b035
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
